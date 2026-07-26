@@ -1,0 +1,7 @@
+title = "Terraform Secrets"
+
+[[rules]]
+id = "terraform-admin-password"
+description = "Detect Terraform admin passwords"
+regex = '''(?i)(admin_password|password)\s*=\s*"[^"]+"'''
+tags = ["terraform"]

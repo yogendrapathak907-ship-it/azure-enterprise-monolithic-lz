@@ -1,0 +1,9 @@
+variable "rgs" {}
+variable "vnets" {}
+variable "subnets" {}
+variable "public_ips" {}
+variable "vms" {}
+variable "bastions" {}
+variable "application_gateways" {}
+variable "key_vaults" {}
+variable "key_vault_secrets" {}
