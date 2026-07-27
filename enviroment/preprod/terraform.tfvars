@@ -4,6 +4,12 @@ rgs = {
     location   = "malaysiawest"
     managed_by = "terraform"
   }
+
+  rg2 = {
+    name       = "rg-teju-dev"
+    location   = "malaysiawest"
+    managed_by = "terraform"
+  }
 }
 
 vnets = {
