@@ -10,6 +10,12 @@ rgs = {
     location   = "malaysiawest"
     managed_by = "terraform"
   }
+
+   rg3 = {
+    name       = "rg-rahul-dev"
+    location   = "malaysiawest"
+    managed_by = "terraform"
+  }
 }
 
 vnets = {
